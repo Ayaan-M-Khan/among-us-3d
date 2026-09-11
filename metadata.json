@@ -1,0 +1,6 @@
+{
+  "name": "The Skeld 3D - Social Deduction",
+  "description": "A 3D multiplayer social deduction game inspired by Among Us set on The Skeld spaceship, featuring serverless WebRTC multiplayer, procedural 3D map, tasks, sabotage, and meetings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
