@@ -1,4 +1,6 @@
-# Among Us 3D
+# The Skeld 3D
+
+The project version is in [package.json](package.json).
 
 A fan-made browser prototype for multiplayer social deduction on a 3D spaceship. Players join a lobby, take on roles, and move between tasks and meetings. The prototype uses Next.js, Three.js, and PeerJS.
 
